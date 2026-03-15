@@ -187,7 +187,7 @@ extern uint32_t MyLUT[256]; //@ alignas(32)
 
 The generator strips both the tag and the `alignas(32)` token when emitting to the header, producing a valid `extern uint32_t MyLUT[256];` declaration. The actual definition (in a separate `.cpp` file) retains `alignas(32)`.
 
-## Header macros (`tnn/compile.h`)
+## Header macros (`prism/compile.h`)
 
 Link against `tnn::prism` to get these macros:
 
